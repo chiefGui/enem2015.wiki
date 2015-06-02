@@ -1,5 +1,3 @@
-# Prepare-se para o ENEM 2015: relação de conteúdos a serem estudados
-
 Para cada grande área do conhecimento, que o MEC chama de Matrizes de referência, temos seus respectivos conteúdos a serem estudados. Para especificidades, selecione algum desejado:
 
 1. [Ciências humanas e suas tecnologias]();
