@@ -47,4 +47,6 @@ _Linguagens, códigos e suas tecnologias, que abrange o conteúdo de Língua Por
 
 - Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia.
 
+***
+
 _Fonte: [https://www.infoenem.com.br/ciencias-humanas-e-suas-tecnologias/](https://www.infoenem.com.br/ciencias-humanas-e-suas-tecnologias/)_
