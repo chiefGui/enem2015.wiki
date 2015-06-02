@@ -1,5 +1,3 @@
-
-***
 ### Diversidade cultural, conflitos e vida em sociedade
 
 - Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil;
