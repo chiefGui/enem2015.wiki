@@ -1,5 +1,4 @@
-### Matérias para estudos
-----
+# Matérias para estudos
 [Ciências humanas e suas tecnologias]();
 
 [Ciências da natureza e suas tecnologias]();
