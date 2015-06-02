@@ -1,4 +1,4 @@
-Seja bem-vindo(a) à Wiki colaborativa com informações úteis, importantes e necessárias para o ENEM 2015.
+Seja bem-vindo(a) à Wiki colaborativa com informações úteis, importantes e necessárias para o ENEM 2015. De antemão, as informações aqui presentes contemplam ajudar os já inscritos na prova.
 
 # ENEM 2015	
 
