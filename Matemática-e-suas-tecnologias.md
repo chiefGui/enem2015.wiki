@@ -64,5 +64,6 @@ construção de argumentação.
 30. Avaliar propostas de intervenção na realidade utilizando conhecimentos de
 estatística e probabilidade.
 
+***
 
 _Fonte: [http://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf](http://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf)_
