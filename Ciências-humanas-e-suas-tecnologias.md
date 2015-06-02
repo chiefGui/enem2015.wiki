@@ -44,3 +44,5 @@
 ### Representação espacial
 
 - Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia.
+
+_Fonte: [https://www.infoenem.com.br/ciencias-humanas-e-suas-tecnologias/](https://www.infoenem.com.br/ciencias-humanas-e-suas-tecnologias/)_
