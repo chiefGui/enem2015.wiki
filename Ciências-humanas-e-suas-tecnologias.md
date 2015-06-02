@@ -1,3 +1,5 @@
+
+***
 ### Diversidade cultural, conflitos e vida em sociedade
 
 - Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil;
@@ -40,8 +42,6 @@
 - Estrutura interna da terra. Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo;
 - Situação geral da atmosfera e classificação climática. As características climáticas do território brasileiro; e
 - Os grandes domínios da vegetação no Brasil e no mundo.
-
- 
 
 ### Representação espacial
 
