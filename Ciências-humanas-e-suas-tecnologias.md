@@ -1,4 +1,6 @@
-### Diversidade cultural, conflitos e vida em sociedade
+_Linguagens, códigos e suas tecnologias, que abrange o conteúdo de Língua Portuguesa (Gramática e Interpretação de Texto), Língua Estrangeira Moderna, Literatura, Artes, Educação Física e Tecnologias da Informação._
+
+#### Diversidade cultural, conflitos e vida em sociedade
 
 - Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil;
 - A Conquista da América. Conflitos entre europeus e indígenas na América colonial. A escravidão e formas de resistência indígena e africana na América;
@@ -6,7 +8,7 @@
 - História dos povos indígenas e a formação sócio-cultural brasileira; e
 - Movimentos culturais no mundo ocidental e seus impactos na vida política e social.
 
-### Formas de organização social, movimentos sociais, pensamento político e ação do Estado
+#### Formas de organização social, movimentos sociais, pensamento político e ação do Estado
 
 - Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa;
 - Revoluções sociais e políticas na Europa Moderna;
@@ -22,7 +24,7 @@
 - A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais. Direitos sociais nas constituições brasileiras. Políticas afirmativas; e
 - Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial.
 
-### Características e transformações das estruturas produtivas
+#### Características e transformações das estruturas produtivas
 
 - Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências;
 - Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia;
@@ -32,7 +34,7 @@
 - Produção e transformação dos espaços agrários. Modernização da agricultura e estruturas agrárias tradicionais. O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo. A relação campo-cidade.
 
 
-### Os domínios naturais e a relação do ser humano com o ambiente
+#### Os domínios naturais e a relação do ser humano com o ambiente
 
 - Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo. Impacto ambiental das atividades econômicas no Brasil. Recursos minerais e energéticos: exploração e impactos. Recursos hídricos; bacias hidrográficas e seus aproveitamentos;
 - As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio. A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico;
@@ -41,7 +43,7 @@
 - Situação geral da atmosfera e classificação climática. As características climáticas do território brasileiro; e
 - Os grandes domínios da vegetação no Brasil e no mundo.
 
-### Representação espacial
+#### Representação espacial
 
 - Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia.
 
