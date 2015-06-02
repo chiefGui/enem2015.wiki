@@ -59,4 +59,6 @@ sistemas de comunicação e informação.
 29. Identificar pela análise de suas linguagens, as tecnologias da comunicação e informação.
 30. Relacionar as tecnologias de comunicação e informação ao desenvolvimento das sociedades e ao conhecimento que elas produzem.
 
+***
+
 _Fonte: [http://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf](http://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf)_
